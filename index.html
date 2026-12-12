@@ -1,10 +1,12 @@
+---
+layout: null
+---
+<!DOCTYPE html>
 <html lang="en-US">
   <head>
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="mobile-web-app-capable" content="yes">
-    <meta name="theme-color" content="#ff473e">
     <title>recipes</title>
     <meta property="og:title" content="recipes">
     <meta property="og:locale" content="en_US">
@@ -12,9 +14,7 @@
     <meta property="og:site_name" content="recipes">
     <link rel="canonical" href="https://www.timetler.com/recipes/">
     <link rel="stylesheet" href="./assets/css/style.css">
-    <link rel="icon" href="./favicon.png" type="image/png" />
-    <link rel="manifest" href="./manifest.json">
-    <link rel="apple-touch-icon" sizes="180x180" href="favicon-180.png">
+    {% include head-custom.html %}
     <link type="application/opensearchdescription+xml" rel="search" href="./search.xml"/>
     <style>
       body {
@@ -126,10 +126,6 @@
           search_input.focus()
         })
       })()
-      // Register service worker
-      if (navigator.serviceWorker && !navigator.serviceWorker.controller) {
-        navigator.serviceWorker.register('./serviceworker.js');
-      }
     </script>
-  <body>
+  </body>
 </html>
