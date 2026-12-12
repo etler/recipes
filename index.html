@@ -1,3 +1,4 @@
+<!DOCTYPE html>
 <html lang="en-US">
   <head>
     <meta charset="UTF-8">
@@ -126,10 +127,9 @@
           search_input.focus()
         })
       })()
-      // Register service worker
-      if (navigator.serviceWorker && !navigator.serviceWorker.controller) {
-        navigator.serviceWorker.register('./serviceworker.js');
+      if ('serviceWorker' in navigator) {
+        navigator.serviceWorker.register('./serviceworker.js').catch(console.error);
       }
     </script>
-  <body>
+  </body>
 </html>
